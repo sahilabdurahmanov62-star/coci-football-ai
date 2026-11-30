@@ -1,0 +1,10 @@
+{
+  "name": "coci-football-ai",
+  "version": "1.0.0",
+  "description": "COCI Football AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
